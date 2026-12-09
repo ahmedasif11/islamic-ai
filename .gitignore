@@ -1,0 +1,24 @@
+# Python
+backend/venv/
+backend/**/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Local secrets and generated data (too big or machine-specific)
+backend/.env
+backend/db/
+backend/data/users.db
+backend/data/islamic_data.jsonl
+backend/eval_results.csv
+
+# Android build output and this computer's SDK path
+mobile_app/.gradle/
+mobile_app/build/
+mobile_app/app/build/
+mobile_app/.idea/
+mobile_app/local.properties
+mobile_app/*.iml
+mobile_app/.cxx/
+*.apk
+
+.DS_Store

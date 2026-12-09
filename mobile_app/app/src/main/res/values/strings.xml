@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Islamic AI</string>
+    <string name="disclaimer">⚠️ Ye app ilm ke liye hai, fatwa ke liye nahi. Har jawab ke neeche diye gaye hawalay (sources) khud zaroor dekhein, aur zaati masail ke liye kisi mustanad aalim se rujoo karein.</string>
+    <string name="hint_question">Apna sawal likhein…</string>
+</resources>

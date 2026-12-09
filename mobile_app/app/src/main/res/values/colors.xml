@@ -1,0 +1,19 @@
+<resources>
+    <color name="green_primary">#0F5132</color>
+    <color name="green_dark">#0A3A24</color>
+    <color name="gold">#C9A227</color>
+    <color name="screen_bg">#F4F1EA</color>
+    <color name="bubble_user">#0F5132</color>
+    <color name="bubble_user_text">#FFFFFF</color>
+    <color name="bubble_bot">#FFFFFF</color>
+    <color name="text_main">#1C1B1A</color>
+    <color name="text_muted">#6B6760</color>
+    <color name="card_bg">#FBFAF6</color>
+    <color name="arabic_text">#0A3A24</color>
+    <color name="conf_high">#2E7D32</color>
+    <color name="conf_medium">#B7791F</color>
+    <color name="conf_low">#C62828</color>
+    <color name="warning_bg">#FFF4DB</color>
+    <color name="supported_bg">#E6F4EA</color>
+    <color name="unsupported_bg">#FDECEA</color>
+</resources>

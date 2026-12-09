@@ -1,0 +1,572 @@
+{
+"1": {
+"name": "Al-Faatiha",
+"english": "The Opening",
+"arabic": "سُوْرَةُ الْفَاتِحَةِ"
+},
+"2": {
+"name": "Al-Baqara",
+"english": "The Cow",
+"arabic": "سُوْرَةُ البَقَرَةِ"
+},
+"3": {
+"name": "Aal-i-Imraan",
+"english": "The Family of Imraan",
+"arabic": "سُوْرَةُ اٰلِ عِمْرٰنَ"
+},
+"4": {
+"name": "An-Nisaa",
+"english": "The Women",
+"arabic": "سُوْرَةُ النِّسَآءِ"
+},
+"5": {
+"name": "Al-Maaida",
+"english": "The Table",
+"arabic": "سُوْرَةُ المَآئِدَةِ"
+},
+"6": {
+"name": "Al-An'aam",
+"english": "The Cattle",
+"arabic": "سُوْرَةُ الْاَنْعَامِ"
+},
+"7": {
+"name": "Al-A'raaf",
+"english": "The Heights",
+"arabic": "سُوْرَةُ الْاَعْرَافِ"
+},
+"8": {
+"name": "Al-Anfaal",
+"english": "The Spoils of War",
+"arabic": "سُوْرَةُ الْاَنْفَالِ"
+},
+"9": {
+"name": "At-Tawba",
+"english": "The Repentance",
+"arabic": "سُوْرَةُ التَّوْبَةِ"
+},
+"10": {
+"name": "Yunus",
+"english": "Jonas",
+"arabic": "سُوْرَةُ يُوْنُسَ"
+},
+"11": {
+"name": "Hud",
+"english": "Hud",
+"arabic": "سُوْرَةُ هُوْدٍ"
+},
+"12": {
+"name": "Yusuf",
+"english": "Joseph",
+"arabic": "سُوْرَةُ يُوسُفَ"
+},
+"13": {
+"name": "Ar-Ra'd",
+"english": "The Thunder",
+"arabic": "سُوْرَةُ الرَّعْدِ"
+},
+"14": {
+"name": "Ibrahim",
+"english": "Abraham",
+"arabic": "سُوْرَةُ اِبْرَاهِيْمَ"
+},
+"15": {
+"name": "Al-Hijr",
+"english": "The Rock",
+"arabic": "سُوْرَةُ الْحِجْرِ"
+},
+"16": {
+"name": "An-Nahl",
+"english": "The Bee",
+"arabic": "سُوْرَةُ النَّحْلِ"
+},
+"17": {
+"name": "Al-Israa",
+"english": "The Night Journey",
+"arabic": "سُوْرَةُ الإِسۡرَاءِ"
+},
+"18": {
+"name": "Al-Kahf",
+"english": "The Cave",
+"arabic": "سُوْرَةُ الْكَهْفِ"
+},
+"19": {
+"name": "Maryam",
+"english": "Mary",
+"arabic": "سُوْرَةُ مَرْيَمَ"
+},
+"20": {
+"name": "Taa-Haa",
+"english": "Taa-Haa",
+"arabic": "سُوْرَةُ طٰهٰ"
+},
+"21": {
+"name": "Al-Anbiyaa",
+"english": "The Prophets",
+"arabic": "سُوْرَةُ الْاَنْۣبِيَآءِ"
+},
+"22": {
+"name": "Al-Hajj",
+"english": "The Pilgrimage",
+"arabic": "سُوْرَةُ الْحَجِّ"
+},
+"23": {
+"name": "Al-Muminoon",
+"english": "The Believers",
+"arabic": "سُوْرَةُ الْمُؤْمِنُوْنَ"
+},
+"24": {
+"name": "An-Noor",
+"english": "The Light",
+"arabic": "سُوْرَةُ النُّوْرِ"
+},
+"25": {
+"name": "Al-Furqaan",
+"english": "The Criterion",
+"arabic": "سُوْرَةُ الْفُرْقَانِ"
+},
+"26": {
+"name": "Ash-Shu'araa",
+"english": "The Poets",
+"arabic": "سُوْرَةُ الشُّعَرَآءِ"
+},
+"27": {
+"name": "An-Naml",
+"english": "The Ant",
+"arabic": "سُوْرَةُ النَّمْلِ"
+},
+"28": {
+"name": "Al-Qasas",
+"english": "The Stories",
+"arabic": "سُوْرَةُ الْقَصَصِ"
+},
+"29": {
+"name": "Al-Ankaboot",
+"english": "The Spider",
+"arabic": "سُوْرَةُ الْعَنْكَبُوْتِ"
+},
+"30": {
+"name": "Ar-Room",
+"english": "The Romans",
+"arabic": "سُوْرَةُ الرُّوْمِ"
+},
+"31": {
+"name": "Luqman",
+"english": "Luqman",
+"arabic": "سُوْرَةُ لُقْمَانَ"
+},
+"32": {
+"name": "As-Sajda",
+"english": "The Prostration",
+"arabic": "سُوْرَةُ السَّجْدَةِ"
+},
+"33": {
+"name": "Al-Ahzaab",
+"english": "The Clans",
+"arabic": "سُوْرَةُ الْاَحْزَابِ"
+},
+"34": {
+"name": "Saba",
+"english": "Sheba",
+"arabic": "سُوْرَةُ سَبَاٍ"
+},
+"35": {
+"name": "Faatir",
+"english": "The Originator",
+"arabic": "سُوْرَةُ فَاطِرٍ"
+},
+"36": {
+"name": "Yaseen",
+"english": "Yaseen",
+"arabic": "سُوْرَةُ يٰسٓ"
+},
+"37": {
+"name": "As-Saaffaat",
+"english": "Those drawn up in Ranks",
+"arabic": "سُوْرَةُ الصَّافَّاتِ"
+},
+"38": {
+"name": "Saad",
+"english": "The letter Saad",
+"arabic": "سُوْرَةُ صٓ"
+},
+"39": {
+"name": "Az-Zumar",
+"english": "The Groups",
+"arabic": "سُوْرَةُ الزُّمَرِ"
+},
+"40": {
+"name": "Ghafir",
+"english": "The Forgiver",
+"arabic": "سُوْرَةُ الْمُؤْمِنِ"
+},
+"41": {
+"name": "Fussilat",
+"english": "Explained in detail",
+"arabic": "سُوْرَةُ فُصِّلَتۡ"
+},
+"42": {
+"name": "Ash-Shura",
+"english": "Consultation",
+"arabic": "سُوْرَةُ الشُّوْرٰي"
+},
+"43": {
+"name": "Az-Zukhruf",
+"english": "Ornaments of gold",
+"arabic": "سُوْرَةُ الزُّخْرُفِ"
+},
+"44": {
+"name": "Ad-Dukhaan",
+"english": "The Smoke",
+"arabic": "سُوْرَةُ الدُّخَانِ"
+},
+"45": {
+"name": "Al-Jaathiya",
+"english": "Crouching",
+"arabic": "سُوْرَةُ الْجَاثِيَةِ"
+},
+"46": {
+"name": "Al-Ahqaf",
+"english": "The Dunes",
+"arabic": "سُوْرَةُ الْاَحْقَافِ"
+},
+"47": {
+"name": "Muhammad",
+"english": "Muhammad",
+"arabic": "سُوْرَةُ مُحَمَّدٍ"
+},
+"48": {
+"name": "Al-Fath",
+"english": "The Victory",
+"arabic": "سُوْرَةُ الْفَتْحِ"
+},
+"49": {
+"name": "Al-Hujuraat",
+"english": "The Inner Apartments",
+"arabic": "سُوْرَةُ الْحُجُراتِ"
+},
+"50": {
+"name": "Qaaf",
+"english": "The letter Qaaf",
+"arabic": "سُوْرَةُ قٓ"
+},
+"51": {
+"name": "Adh-Dhaariyat",
+"english": "The Winnowing Winds",
+"arabic": "سُوْرَةُ الذَّارِياتِ"
+},
+"52": {
+"name": "At-Tur",
+"english": "The Mount",
+"arabic": "سُوْرَةُ الطُّوْرِ"
+},
+"53": {
+"name": "An-Najm",
+"english": "The Star",
+"arabic": "سُوْرَةُ النَّجْمِ"
+},
+"54": {
+"name": "Al-Qamar",
+"english": "The Moon",
+"arabic": "سُوْرَةُ الْقَمَرِ"
+},
+"55": {
+"name": "Ar-Rahmaan",
+"english": "The Beneficent",
+"arabic": "سُوْرَةُ الرَّحْمٰنِ"
+},
+"56": {
+"name": "Al-Waaqia",
+"english": "The Inevitable",
+"arabic": "سُوْرَةُ الْوَاقِعَةِ"
+},
+"57": {
+"name": "Al-Hadid",
+"english": "The Iron",
+"arabic": "سُوْرَةُ الْحَدِيْدِ"
+},
+"58": {
+"name": "Al-Mujaadila",
+"english": "The Pleading Woman",
+"arabic": "سُوْرَةُ الْمُجَادَلَةِ"
+},
+"59": {
+"name": "Al-Hashr",
+"english": "The Exile",
+"arabic": "سُوْرَةُ الْحَشْرِ"
+},
+"60": {
+"name": "Al-Mumtahana",
+"english": "She that is to be examined",
+"arabic": "سُوْرَةُ الْمُمْتَحِنَةِ"
+},
+"61": {
+"name": "As-Saff",
+"english": "The Ranks",
+"arabic": "سُوْرَةُ الصَّفِّ"
+},
+"62": {
+"name": "Al-Jumu'a",
+"english": "Friday",
+"arabic": "سُوْرَةُ الْجُمُعَةِ"
+},
+"63": {
+"name": "Al-Munaafiqoon",
+"english": "The Hypocrites",
+"arabic": "سُوْرَةُ الْمُنَافِقُوْنَ"
+},
+"64": {
+"name": "At-Taghaabun",
+"english": "Mutual Disillusion",
+"arabic": "سُوْرَةُ التَّغَابُنِ"
+},
+"65": {
+"name": "At-Talaaq",
+"english": "Divorce",
+"arabic": "سُوْرَةُ الطَّلَاقِ"
+},
+"66": {
+"name": "At-Tahrim",
+"english": "The Prohibition",
+"arabic": "سُوْرَةُ التَّحْرِيْمِ"
+},
+"67": {
+"name": "Al-Mulk",
+"english": "The Sovereignty",
+"arabic": "سُوْرَةُ الْمُلْكِ"
+},
+"68": {
+"name": "Al-Qalam",
+"english": "The Pen",
+"arabic": "سُوْرَةُ الْقَلَمِ"
+},
+"69": {
+"name": "Al-Haaqqa",
+"english": "The Reality",
+"arabic": "سُوْرَةُ الْحَآقَّةِ"
+},
+"70": {
+"name": "Al-Ma'aarij",
+"english": "The Ascending Stairways",
+"arabic": "سُوْرَةُ الْمَعَارِجِ"
+},
+"71": {
+"name": "Nooh",
+"english": "Noah",
+"arabic": "سُوْرَةُ نُوْحٍ"
+},
+"72": {
+"name": "Al-Jinn",
+"english": "The Jinn",
+"arabic": "سُوْرَةُ الْجِنِّ"
+},
+"73": {
+"name": "Al-Muzzammil",
+"english": "The Enshrouded One",
+"arabic": "سُوْرَةُ الْمُزَّمِّلِ"
+},
+"74": {
+"name": "Al-Muddaththir",
+"english": "The Cloaked One",
+"arabic": "سُوْرَةُ الْمُدَّثِّرِ"
+},
+"75": {
+"name": "Al-Qiyaama",
+"english": "The Resurrection",
+"arabic": "سُوْرَةُ الْقِيَامَةِ"
+},
+"76": {
+"name": "Al-Insaan",
+"english": "Man",
+"arabic": "سُوْرَةُ الدَّهْرِ"
+},
+"77": {
+"name": "Al-Mursalaat",
+"english": "The Emissaries",
+"arabic": "سُوْرَةُ الْمُرْسَلَاتِ"
+},
+"78": {
+"name": "An-Naba",
+"english": "The Announcement",
+"arabic": "سُوْرَةُ النَّبَاِ"
+},
+"79": {
+"name": "An-Naazi'aat",
+"english": "Those who drag forth",
+"arabic": "سُوْرَةُ النَّازِعَاتِ"
+},
+"80": {
+"name": "Abasa",
+"english": "He frowned",
+"arabic": "سُوْرَةُ عَبَسَ"
+},
+"81": {
+"name": "At-Takwir",
+"english": "The Overthrowing",
+"arabic": "سُوْرَةُ التَّكْوِيْرِ"
+},
+"82": {
+"name": "Al-Infitaar",
+"english": "The Cleaving",
+"arabic": "سُوْرَةُ الْاِنْفِطَارِ"
+},
+"83": {
+"name": "Al-Mutaffifin",
+"english": "Defrauding",
+"arabic": "سُوْرَةُ المُطَفِّفِيْنَ"
+},
+"84": {
+"name": "Al-Inshiqaaq",
+"english": "The Splitting Open",
+"arabic": "سُوْرَةُ الاِنْشِقَاقِ"
+},
+"85": {
+"name": "Al-Burooj",
+"english": "The Constellations",
+"arabic": "سُوْرَةُ الْبُرُوْجِ"
+},
+"86": {
+"name": "At-Taariq",
+"english": "The Morning Star",
+"arabic": "سُوْرَةُ الطَّارِقِ"
+},
+"87": {
+"name": "Al-A'laa",
+"english": "The Most High",
+"arabic": "سُوْرَةُ الْاَعْلٰي"
+},
+"88": {
+"name": "Al-Ghaashiya",
+"english": "The Overwhelming",
+"arabic": "سُوْرَةُ الْغَاشِيَةِ"
+},
+"89": {
+"name": "Al-Fajr",
+"english": "The Dawn",
+"arabic": "سُوْرَةُ الْفَجْرِ"
+},
+"90": {
+"name": "Al-Balad",
+"english": "The City",
+"arabic": "سُوْرَةُ الْبَلَدِ"
+},
+"91": {
+"name": "Ash-Shams",
+"english": "The Sun",
+"arabic": "سُوْرَةُ الشَّمْسِ"
+},
+"92": {
+"name": "Al-Lail",
+"english": "The Night",
+"arabic": "سُوْرَةُ الَّيْلِ"
+},
+"93": {
+"name": "Ad-Dhuhaa",
+"english": "The Morning Hours",
+"arabic": "سُوْرَةُ الضُّحٰي"
+},
+"94": {
+"name": "Ash-Sharh",
+"english": "The Consolation",
+"arabic": "سُوْرَةُ الشَّرْحِ"
+},
+"95": {
+"name": "At-Tin",
+"english": "The Fig",
+"arabic": "سُوْرَةُ التِّيْنِ"
+},
+"96": {
+"name": "Al-Alaq",
+"english": "The Clot",
+"arabic": "سُوْرَةُ الْعَلَقِ"
+},
+"97": {
+"name": "Al-Qadr",
+"english": "The Power, Fate",
+"arabic": "سُوْرَةُ الْقَدْرِ"
+},
+"98": {
+"name": "Al-Bayyina",
+"english": "The Evidence",
+"arabic": "سُوْرَةُ الْبَيِّنَةِ"
+},
+"99": {
+"name": "Az-Zalzala",
+"english": "The Earthquake",
+"arabic": "سُوْرَةُ الزِّلْزَالِ"
+},
+"100": {
+"name": "Al-Aadiyaat",
+"english": "The Chargers",
+"arabic": "سُوْرَةُ العٰدِيٰتِ"
+},
+"101": {
+"name": "Al-Qaari'a",
+"english": "The Calamity",
+"arabic": "سُوْرَةُ الْقَارِعَةِ"
+},
+"102": {
+"name": "At-Takaathur",
+"english": "Competition",
+"arabic": "سُوْرَةُ التَّكَاثُرِ"
+},
+"103": {
+"name": "Al-Asr",
+"english": "The Declining Day, Epoch",
+"arabic": "سُوْرَةُ الْعَصْرِ"
+},
+"104": {
+"name": "Al-Humaza",
+"english": "The Traducer",
+"arabic": "سُوْرَةُ الْهُمَزَةِ"
+},
+"105": {
+"name": "Al-Fil",
+"english": "The Elephant",
+"arabic": "سُوْرَةُ الْفِيْلِ"
+},
+"106": {
+"name": "Quraish",
+"english": "Quraysh",
+"arabic": "سُوْرَةُ قُرَيْشٍ"
+},
+"107": {
+"name": "Al-Maa'un",
+"english": "Almsgiving",
+"arabic": "سُوْرَةُ الْمَاعُوْنِ"
+},
+"108": {
+"name": "Al-Kawthar",
+"english": "Abundance",
+"arabic": "سُوْرَةُ الْكَوْثَرِ"
+},
+"109": {
+"name": "Al-Kaafiroon",
+"english": "The Disbelievers",
+"arabic": "سُوْرَةُ الْكَافِرُوْنَ"
+},
+"110": {
+"name": "An-Nasr",
+"english": "Divine Support",
+"arabic": "سُوْرَةُ النَّصْرِ"
+},
+"111": {
+"name": "Al-Masad",
+"english": "The Palm Fibre",
+"arabic": "سُوْرَةُ المَسَدِ"
+},
+"112": {
+"name": "Al-Ikhlaas",
+"english": "Sincerity",
+"arabic": "سُوْرَةُ الْاِخْلَاصِ"
+},
+"113": {
+"name": "Al-Falaq",
+"english": "The Dawn",
+"arabic": "سُوْرَةُ الْفَلَقِ"
+},
+"114": {
+"name": "An-Naas",
+"english": "Mankind",
+"arabic": "سُوْرَةُ النَّاسِ"
+}
+}

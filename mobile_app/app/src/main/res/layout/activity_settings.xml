@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/welcomeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Assalam o Alaikum! 🌙\nApne baare mein bataiye taake jawab aapke mutabiq hon."
+            android:textColor="@color/text_main"
+            android:textSize="17sp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="Aapka naam">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textPersonName" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            style="@style/SettingsHeader"
+            android:text="Jawab ki zubaan" />
+
+        <RadioGroup
+            android:id="@+id/groupLanguage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/langUrdu"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="اردو (Urdu)" />
+
+            <RadioButton
+                android:id="@+id/langEnglish"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="English" />
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Note: llama3.2 English mein behtar jawab deta hai."
+            android:textColor="@color/text_muted"
+            android:textSize="12sp" />
+
+        <TextView
+            style="@style/SettingsHeader"
+            android:text="Aapka ilm ka level" />
+
+        <RadioGroup
+            android:id="@+id/groupLevel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/levelBeginner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Beginner (aasan aur mukhtasar)" />
+
+            <RadioButton
+                android:id="@+id/levelIntermediate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Intermediate" />
+
+            <RadioButton
+                android:id="@+id/levelAdvanced"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Advanced (tafseeli)" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/SettingsHeader"
+            android:text="Kin sources mein dhoondna hai?" />
+
+        <CheckBox
+            android:id="@+id/srcQuran"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quran" />
+
+        <CheckBox
+            android:id="@+id/srcHadith"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hadith (Bukhari, Muslim)" />
+
+        <CheckBox
+            android:id="@+id/srcTafsir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tafsir Ibn Kathir" />
+
+        <CheckBox
+            android:id="@+id/srcFiqh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fiqh (Al-Umm, Arabic) — agar ingest kiya ho" />
+
+        <TextView
+            style="@style/SettingsHeader"
+            android:text="Server (laptop) ka address" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="http://10.0.2.2:8000">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/inputServer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textUri" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Emulator: http://10.0.2.2:8000\nAsli phone: http://LAPTOP-KA-IP:8000 (maslan http://192.168.1.5:8000), dono ek hi WiFi par"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTest"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Connection test karein"
+            android:textAllCaps="false" />
+
+        <TextView
+            android:id="@+id/testResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/text_main"
+            android:textSize="13sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:text="Save karein"
+            android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

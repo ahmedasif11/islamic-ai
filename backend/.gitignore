@@ -1,0 +1,7 @@
+venv/
+db/
+.env
+__pycache__/
+data/users.db
+data/islamic_data.jsonl
+eval_results.csv
